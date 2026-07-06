@@ -1,0 +1,12 @@
+CREATE DATABASE network_monitor;
+
+USE network_monitor;
+
+CREATE TABLE traffic (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    packet_size INT,
+    protocol INT,
+    time VARCHAR(50)
+);
+
+select * from  traffic
